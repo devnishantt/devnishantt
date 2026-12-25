@@ -21,7 +21,7 @@
 <path d="M34,138 L55.6,138 L77.3,138 L98.9,138 L120.6,138 L142.2,138 L163.9,138 L185.5,138 L207.1,138 L228.8,138 L250.4,138 L272.1,138 L293.7,138 L315.4,138 L337.0,138 L358.6,138 L380.3,138 L401.9,138 L423.6,138 L445.2,138 L466.9,138 L488.5,138 L510.1,138 L531.8,138 L553.4,138 L575.1,138 L596.7,138 L618.4,138 L640.0,138" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" clip-path="url(#sweep)" filter="url(#glow)"/>
 <rect x="-6" y="62" width="40" height="150" fill="url(#head)">
   <animate attributeName="x" values="-6;600" dur="7s" repeatCount="indefinite"/></rect>
-<text x="34" y="228" class="ax">Nov 27</text><text x="640" y="228" class="ax" text-anchor="end">today</text>
+<text x="34" y="228" class="ax">Nov 28</text><text x="640" y="228" class="ax" text-anchor="end">today</text>
 <line x1="676" y1="62" x2="676" y2="212" stroke="#1d3b29"/>
 <circle cx="706" cy="73" r="5" fill="#3fb950"/>
 <circle cx="706" cy="73" r="5" fill="none" stroke="#3fb950" stroke-width="1.5"><animate attributeName="r" values="5;13" dur="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.2s" repeatCount="indefinite"/></circle>
